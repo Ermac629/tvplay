@@ -17,4 +17,4 @@ O app não inclui canais, filmes nem listas.
 
 Depois de instalar, você pode desligar a permissão do passo 3.
 
-As próximas versões aparecem dentro do próprio app, em ⋯ > Procurar atualização.
+As próximas versões aparecem dentro do próprio app, em Ajustes > Procurar atualização.
